@@ -1,0 +1,13 @@
+{
+  "tarefa": "classificar_postura",
+  "nome_modelo": "YOLOv8n-cls",
+  "descricao_ciclo": "O braço parte da posição recolhida, alcança a posição estendida e volta à posição recolhida.",
+  "imagem": 160,
+  "roi": [0.32, 0.10, 0.66, 0.705],
+  "confianca": 0.62,
+  "ordem": ["origem", "extremo", "origem"],
+  "nomes_zonas": {"origem": "Recolhido", "extremo": "Estendido", "transito": "Em transição"},
+  "persistencia": 2,
+  "rearme": 2,
+  "timeout_s": 6.0
+}

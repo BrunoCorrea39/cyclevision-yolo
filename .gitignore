@@ -1,0 +1,5 @@
+__pycache__/
+treinamentos/
+modelos/yolov8n-cls.pt
+*.csv.tmp
+.venv*/

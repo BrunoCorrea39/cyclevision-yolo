@@ -1,0 +1,39 @@
+{
+  "video": {
+    "arquivo": "videos/fanuc.mp4",
+    "titulo": "Fanuc robot sorting in BRS2 Amazon fulfilment centre in Swindon",
+    "autor": "Marc Auledas Noguera",
+    "data_gravacao": "2025-03-26",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fanuc_robot_sorting_in_BRS2_Amazon_fulfilment_centre_in_Swindon.webm",
+    "licenca": "CC BY 4.0",
+    "url_licenca": "https://creativecommons.org/licenses/by/4.0/",
+    "transformacoes": "O arquivo MP4 deriva da versão pública de 854 × 480 pixels a 30 quadros/s. A gravação contínua foi transcodificada a 10 quadros/s, na velocidade original, sem áudio. A apresentação reúne recortes e uma demonstração com a postura e a contagem sobrepostas.",
+    "resolucao": [854, 480],
+    "quadros": 656,
+    "quadros_por_segundo": 10,
+    "duracao_s": 65.6,
+    "sha256": "e53c640a47eed85982bc6baf6c45c2866255f39fda6f47a1be24b204f61bf8cf"
+  },
+  "classificador": {
+    "arquitetura": "Ultralytics YOLOv8n-cls",
+    "metodo": "Classificação de um recorte por quadro em três posturas. Os pesos de partida foram ajustados no vídeo do FANUC.",
+    "licenca_pesos_base": "AGPL-3.0",
+    "url_licenca": "https://github.com/ultralytics/ultralytics/blob/v8.3.228/LICENSE",
+    "pesos_base": {
+      "arquivo": "modelos/yolov8n-cls.pt",
+      "fonte": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8n-cls.pt",
+      "sha256": "11fa19f2aea79bc960d680a13f82f22105982b325eb9e17a4a5e1a9f8245980a"
+    },
+    "pesos_ajustados": {
+      "arquivo": "modelos/postura_fanuc.pt",
+      "sha256": "001654125112b5bd47e56d4051bc0a86e3acdca206d211c177503e21fa485b07",
+      "preparacao_para_entrega": "Os caminhos de treino registrados nos metadados foram convertidos em referências relativas. Os valores dos tensores são idênticos aos obtidos no treino original."
+    }
+  },
+  "anotacoes": {
+    "rotulos_postura": "dados/posturas_fanuc.csv",
+    "uso": "Os intervalos inclusivos e o passo do CSV selecionam 115 quadros para treino e 43 para ajuste. Todos pertencem à mesma gravação.",
+    "referencia_visual": "dados/referencia_visual_fanuc.csv",
+    "criterio_visual": "Os 21 retornos foram marcados por IA por inspeção visual da gravação, antes da consulta às previsões do classificador. A coluna retorno_primeira_postura_recolhida_s marca o começo visual da volta, com incerteza aproximada de ±0,25 s."
+  }
+}
